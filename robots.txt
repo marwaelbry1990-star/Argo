@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://argo-6rp.pages.dev/sitemap.xml
